@@ -10,13 +10,13 @@ Atuo no desenvolvimento de soluções de alta performance e arquiteturas escalá
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dart,flutter,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,php,python,django,fastapi,flask,java,spring,c,cpp,postgres,mysql,mongodb,redis,supabase,firebase,docker,aws,azure,cloudflare,gcp,git,github,githubactions,linux,mint,ubuntu,debian,arch,figma&perline=13" />
+    <img src="https://skillicons.dev/icons?i=dart,kotlin,flutter,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,php,python,django,fastapi,flask,java,spring,c,cpp,postgres,mysql,mongodb,cassandra,redis,supabase,rabbitmq,graphql,sentry,grafana,prometheus,firebase,docker,aws,azure,cloudflare,gcp,git,github,githubactions,gitlab,linux,mint,ubuntu,debian,redhat,arch,kali,figma&perline=13" />
   </a>
 </p>
 
-* **Linguagens Principais:** Dart, TypeScript, Python, Java, C/C++
+* **Linguagens Principais:** Dart, TypeScript, Python, Java, C/C++, Delphi
 * **Frameworks & Backends:** Flutter (Mobile & Desktop), NestJS, Angular, FastAPI, Spring Boot, PHP
-* **Arquitetura & Bancos de Dados:** Clean Architecture, TDD, RESTful APIs, WebSockets | PostgreSQL, MySQL, Redis, MongoDB
+* **Arquitetura & Bancos de Dados:** Clean Architecture, TDD, RESTful APIs, WebSockets | PostgreSQL, MySQL, Oracle DB, Redis, MongoDB
 * **DevOps & Infraestrutura:** Docker, CI/CD (GitHub Actions), Linux (Arch/Mint), Cloudflare, AWS (EC2, S3, RDS)
 
 ---
