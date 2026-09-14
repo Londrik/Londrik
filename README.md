@@ -43,12 +43,15 @@ Conjunto de soluções e aplicações práticas desenvolvidas em ambiente de cap
 ### Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Londrik&theme=tokyonight" alt="Streak do GitHub" height="180em" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Londrik&theme=tokyonight" alt="Streak do GitHub" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Londrik&layout=compact&theme=tokyonight&hide=HTML,CSS,TeX,Tex,Text,Jupyter%20Notebook,jupyter%20notebook,html,css" alt="Linguagens mais usadas" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Londrik&theme=tokyonight" alt="Linguagens mais usadas" height="180em" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Londrik&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&show=lines_of_code,loc" alt="Estatísticas Gerais com Linhas de Código" height="170" />
 </p>
+
+---
 
 ### Vamos nos conectar?
 
