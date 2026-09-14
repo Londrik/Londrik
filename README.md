@@ -44,7 +44,7 @@ Conjunto de soluções e aplicações práticas desenvolvidas em ambiente de cap
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Londrik&theme=tokyonight" alt="Streak do GitHub" height="170" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Londrik&layout=compact&theme=tokyonight&hide=HTML,CSS,TeX,Tex,Text,Jupyter%20Notebook,jupyter%20notebook,html,css" alt="Linguagens mais usadas" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Londrik&layout=compact&theme=tokyonight&hide=HTML,CSS,TeX,ejs,Tex,Text,Jupyter%20Notebook,jupyter%20notebook,html,css" alt="Linguagens mais usadas" height="170" />
 </p>
 
 <p align="center">
