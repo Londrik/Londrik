@@ -1,8 +1,8 @@
-# Olá, me chamo Henry Ribeiro dos Santos Cardoso 👋
+# Olá, me chamo Henry Ribeiro dos Santos Cardoso
 
-### Engenheiro de Software | Full-Stack & Systems
+### Engenheiro de Software | IA Generativa · Dados · Sistemas Distribuídos
 
-Atuo no desenvolvimento de soluções de alta performance e arquiteturas escaláveis. Com forte domínio no ecossistema **TypeScript**, construo aplicações robustas integrando ecossistemas modernos de backend e ferramentas de automação. Focado em engenharia limpa, testes automatizados e otimização de infraestrutura.
+Engenheiro de Software com sólida vivência no ciclo completo de engenharia distribuída, integrando **Agentes de Inteligência Artificial Generativa (LLMs)**, **microsserviços transacionais ACID de alta concorrência** e pipelines analíticos de **Big Data & Data Lakehouse**. Especialista em Clean Architecture com Python (FastAPI, PySpark), TypeScript (React, Vite, Node, Bun) e Flutter/Dart (Isolates, Drift Offline-First). Domínio aprofundado em PostgreSQL Internals (MVCC, HOT, PgBouncer), bancos em memória (Redis Locks com Lua), Azure Databricks (Lakeflow Jobs/Pipelines) e orquestração de segurança defensiva (Purple Team SIEM e conformidade rigorosa com OWASP Top 10 LLM e LGPD).
 
 ---
 
@@ -10,33 +10,83 @@ Atuo no desenvolvimento de soluções de alta performance e arquiteturas escalá
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dart,kotlin,flutter,js,ts,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,php,python,django,fastapi,flask,java,spring,c,cpp,postgres,mysql,mongodb,cassandra,redis,supabase,rabbitmq,graphql,sentry,grafana,prometheus,firebase,docker,aws,azure,cloudflare,gcp,git,github,githubactions,gitlab,linux,mint,ubuntu,debian,redhat,arch,kali,figma&perline=13" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,cassandra,redis,supabase,ts,js,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,bun,dart,flutter,kotlin,swift,java,spring,c,cpp,rust,php,rabbitmq,graphql,sentry,grafana,prometheus,docker,aws,azure,gcp,cloudflare,git,github,githubactions,gitlab,linux,redhat,arch,debian,ubuntu,fedora&perline=14" />
   </a>
 </p>
 
-* **Linguagens Principais:** Dart, TypeScript, Python, Java, C/C++, Delphi
-* **Frameworks & Backends:** Flutter (Mobile & Desktop), NestJS, Angular, FastAPI, Spring Boot, PHP
-* **Arquitetura & Bancos de Dados:** Clean Architecture, TDD, RESTful APIs, WebSockets | PostgreSQL, MySQL, Oracle DB, Redis, MongoDB
-* **DevOps & Infraestrutura:** Docker, CI/CD (GitHub Actions), Linux (Arch/Mint), Cloudflare, AWS (EC2, S3, RDS)
+- **Linguagens:** Python 3.12, TypeScript, JavaScript, Dart, Java, C/C++, Rust, Delphi, PHP, Kotlin, Swift
+- **Backend & Runtimes:** FastAPI, SQLModel, asyncpg, Node.js, Bun, Express, NestJS, Spring Boot, Django, Flask
+- **IA Generativa & Agentes:** Gemini API, Function Calling determinístico, Sanitização de PII (ZDR), RAG Vetorizado, OWASP Top 10 LLM
+- **Engenharia de Dados & BI:** Azure Databricks (Lakeflow, Unity Catalog), PySpark (Medallion Architecture), DuckDB (pushdown/httpfs), MinIO S3, Power BI (DAX)
+- **Bancos de Dados & Cache:** PostgreSQL 16 (MVCC internals, HOT, PgBouncer), Redis 7.2 (Redlock, scripts Lua), OracleDB, MySQL, MongoDB, Cassandra, Supabase, Drift (SQLite)
+- **Mobile & Frontend:** Flutter & Dart (Isolates, Drift Offline-First, BLoC), React, Vite, Next.js, Vue, Angular, Tailwind CSS, Bootstrap
+- **Mensageria & Observabilidade:** RabbitMQ, GraphQL, WebSockets, OpenTelemetry, Prometheus, Grafana, Sentry
+- **Segurança, Cloud & DevOps:** Fedora Linux (SELinux, iptables), SIEM (Elasticsearch, Microsoft Sentinel SC-200), SAST/DAST (Ruff, Bandit), Docker, AWS (EC2, S3, RDS), Azure, GCP, Cloudflare, CI/CD (GitHub Actions, GitLab CI/CD)
+
+---
+
+### Experiência Profissional
+
+#### **Engenheiro de Software / Backend Developer** — Brassol *(Jul 2026 – Presente)*
+*Brasília-DF (Remoto)*
+- Arquitetura e desenvolvimento de microsserviços SaaS utilizando Python e FastAPI, garantindo baixa latência para frontend web e app mobile em Flutter.
+- Engenharia de integração e sincronização de dados entre APIs modernas e sistemas corporativos em Delphi com OracleDB.
+- Modelagem avançada, particionamento e otimização de consultas em PostgreSQL 16, além de camadas de cache e locks distribuídos via Redis.
+- Implementação de observabilidade contínua com OpenTelemetry, Prometheus, Grafana e Sentry, com auditorias e conformidade às diretrizes OWASP.
+- Sustentação de esteiras de CI/CD para deploy ágil, linting estrito e suítes completas de testes automatizados com Pytest.
+
+#### **Desenvolvedor Full Stack** — T4B *(Mar 2025 – Jun 2026)*
+*Brasília-DF*
+- Desenvolvimento de frontend escalável de produto SaaS com React, Vite e TypeScript, reduzindo o tempo de carregamento e build em 20%.
+- Implementação de APIs RESTful estruturadas com Node.js, Bun e Express, gerando ganho de performance em consultas de 30%.
+- Migração e monitoramento de infraestrutura em nuvem na AWS (EC2, S3, RDS), com otimização de custos operacionais em 15%.
+- Participação em times ágeis (Scrum), revisão técnica de código e garantia de entrega contínua.
+
+#### **Software Engineer / Automação** — Conecta Tecnologias *(Jan 2021 – Fev 2022)*
+*Brasília-DF*
+- Desenvolvimento de scripts de automação em Python para rotinas críticas de backup e integridade de dados operacionais.
+- Construção e suporte de sistema web interno para controle e abertura de chamados técnicos.
+- Diagnóstico e manutenção de redes de computadores, servidores e estações de trabalho.
+
+#### **Desenvolvedor C/C++ & Sistemas Embarcados** — Evolve *(Fev 2019 – Dez 2024)*
+*Brasília-DF*
+- Programação em baixo nível e firmware para microcontroladores ESP32 em soluções de IoT e telemetria de sensores.
+- Execução de testes de integração e depurações de memória e concorrência em sistemas embarcados.
+- Criação de documentação técnica detalhada para arquitetura e treinamento técnico interno.
 
 ---
 
 ### Projetos em Destaque
 
-#### [Controle de Frotas (Backend)](https://github.com/Londrik/Controle-de-frotas-.git)
-API altamente robusta desenvolvida para gerenciamento de veículos, rotas e logística interna comercial. Projetada com foco em segurança, alta performance de endpoints e separação limpa de conceitos.
-* **Tech Stack:** Java, Spring Boot, Modelagem Avançada de Dados.
+#### [Motor Transacional ACID de Alta Concorrência](https://github.com/Londrik/motor-transacional-acid)
+Mecanismo de liquidação contábil e reserva de recursos sob colisão extrema. Implementa garantia ACID sem dual-write via Transactional Outbox Pattern (com índices parciais) e Ledger Append-Only com chaves UUID de idempotência.
+- **Destaques:** Otimização de MVCC em PostgreSQL com `fillfactor = 80` para updates in-place via HOT (Heap-Only Tuples); Locks distribuídos no Redis com aquisição atômica e serialização pessimista segura (`SELECT FOR UPDATE`); Benchmark k6 com 7.255 ops/30s sob 50 VUs em hot accounts (240 req/s, 0,00% de falhas).
+- **Tech Stack:** FastAPI, PostgreSQL 16, Redis Lock (Lua), asyncpg, k6, PgBouncer.
 
-#### [Plataforma para Inclusão Digital](https://github.com/Londrik/idosos.git)
-Iniciativa voltada para acessibilidade e usabilidade simplificada, otimizando fluxos de interação e interfaces pensadas de forma responsiva para o público idoso.
-* **Tech Stack:** Web/Mobile, UX/UI Adaptada, Acessibilidade Aplicada.
+#### [Agentes de IA Corporativos com Guardrails & LGPD](https://github.com/Londrik/agentes-ia-guardrails-lgpd)
+Ecossistema multiagente corporativo operando sob Clean Architecture, estruturado em pipeline sequencial de 3 Gems com 100% de cobertura de testes no Pytest.
+- **Destaques:** Mascaramento determinístico via Regex para CPF/CNPJ e bloqueio de Prompt Injection (OWASP LLM01/LLM02) com Zero Data Retention (ZDR); Mapeamento determinístico de intenções com fallback local por Regex contra Excessive Agency (LLM06); Emissão de relatórios em PDF com marca d'água LGPD e interface interativa via Streamlit.
+- **Tech Stack:** Google Gemini API, Clean Architecture, Pydantic v2, Streamlit, OWASP LLM.
 
-#### [Sistema de Gerenciamento de Biblioteca](https://github.com/Londrik/biblioteca.git)
-Aplicação estruturada para controle, empréstimo, devolução e catalogação de acervos bibliográficos, contando com painel administrativo e manipulação dinâmica de dados.
-* **Tech Stack:** PHP, Banco de Dados Relacional, SQL.
+#### [Azure / S3 Lakehouse (Medallion Architecture)](https://github.com/Londrik/azure-lakehouse-reviews)
+Data Lakehouse analítico ponta a ponta implementando a arquitetura Medalhão (Bronze, Silver e Gold) para ingestão escalável, saneamento de schemas e cálculo distribuído de métricas analíticas.
+- **Destaques:** ETL batch com PySpark 3.5 sobre MinIO S3 com compactação Snappy e particionamento Hive temporal; Camada analítica desacoplada com DuckDB via extensão httpfs executando pushdown queries vetorizadas in-memory direto do S3; Dashboard operacional em Streamlit + Plotly Express com restrição de memória contida (<= 1 GB).
+- **Tech Stack:** PySpark 3.5, Databricks Lakeflow, DuckDB, MinIO S3, Streamlit, Plotly.
 
-#### [Repositório de Capacitação Técnica (SENAI)](https://github.com/Londrik/Senai.git)
-Conjunto de soluções e aplicações práticas desenvolvidas em ambiente de capacitação técnica, focando na lógica de programação, estruturas de dados e boas práticas de codificação.
+#### [Purple Team Homelab & Automação SOAR](https://github.com/Londrik/purple-team-homelab)
+Ambiente integrado de emulação de adversários (Red Team) e detecção defensiva automatizada com resposta em tempo real (SOAR) em Linux Fedora nativo.
+- **Destaques:** Ingest Pipeline no Elasticsearch normalizando logs brutos para o Elastic Common Schema (ECS 8.x); Detection Engine no Kibana mapeado para a matriz MITRE ATT&CK (SQLi T1190, Path Traversal T1083, BOLA T1068); Resposta automatizada via Webhooks acionando regras no kernel Linux (iptables) para isolamento imediato de IPs atacantes.
+- **Tech Stack:** Elasticsearch 8, Kibana SIEM, Filebeat ECS, Netfilter/iptables, Fedora SELinux.
+---
+
+### Formação & Especializações
+
+- **Bacharelado em Engenharia de Software** — Universidade Católica de Brasília (UCB) | *6º Período · CRA: 9,2*
+- **Técnico em Desenvolvimento de Sistemas** — SENAI
+- **Cibersegurança (Red/Blue Team & SOC):** PortSwigger Academy (Server-side & Client-side Paths, ~50h), TryHackMe & HTB (Pre-Security Path & Starting Point), Microsoft Learn SC-200 (Mitigar Ameaças com Microsoft Sentinel), Cisco & LetsDefend (SOC Tier 1)
+- **IA Generativa, Prompt & Agentes:** DeepLearning.AI (Prompting Essentials, Multimodal RAG), Google Cloud & Anthropic (GenAI & Interactive Prompt Engineering), Microsoft Learn AI-102 (Azure AI Engineer & OpenAI Service RAG)
+- **Engenharia de Dados (Azure & Databricks):** Microsoft Learn DP-203 / DP-700 (Databricks Lakeflow, Unity Catalog, PySpark), Power BI PL-300 (DAX Advanced, Modelagem Semântica)
+- **DevOps, Containers & Cloud:** Docker, Kubernetes & CI/CD Pipelines | Certificações: Microsoft Certified Azure AI Fundamentals (AI-900) e AWS Certified Cloud Practitioner
 
 ---
 
@@ -55,8 +105,17 @@ Conjunto de soluções e aplicações práticas desenvolvidas em ambiente de cap
 
 ### Vamos nos conectar?
 
-* **LinkedIn:** [in/henryribeiro](https://www.linkedin.com/in/henryribeiro)
-* **WhatsApp:** [(61) 9685-2499](https://wa.me/556196852499)
-* **E-mail:** [henry.ribeiro2005@gmail.com](mailto:henry.ribeiro2005@gmail.com)
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/henryribeiro">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://wa.me/556196852499">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="mailto:henry.ribeiro2005@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Londrik">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
