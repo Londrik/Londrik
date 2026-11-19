@@ -10,7 +10,7 @@ Engenheiro de Software com sólida vivência no ciclo completo de engenharia dis
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,cassandra,redis,supabase,ts,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,bun,dart,flutter,kotlin,swift,java,spring,c,cpp,rust,php,rabbitmq,graphql,sentry,grafana,prometheus,docker,aws,azure,gcp,cloudflare,git,github,githubactions,gitlab,linux,redhat,arch,debian,ubuntu,fedora&perline=14" alt="Stack Tecnológica" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,cassandra,redis,supabase,elasticsearch,kafka,pytorch,tensorflow,sklearn,ts,react,nextjs,tailwind,nodejs,express,nestjs,bun,dart,flutter,kotlin,swift,java,spring,c,cpp,rust,rabbitmq,graphql,sentry,grafana,prometheus,docker,kubernetes,aws,azure,gcp,cloudflare,git,github,githubactions,gitlab,linux,kali,debian,ubuntu&perline=14" alt="Stack Tecnológica" />
   </a>
 </p>
 
