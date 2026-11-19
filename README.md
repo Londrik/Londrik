@@ -1,6 +1,6 @@
 # Olá, me chamo Henry Ribeiro dos Santos Cardoso
 
-### Engenheiro de Software | IA Generativa · Dados · Sistemas Distribuídos
+### Software Engineer | Distributed Systems, GenAI, Data Lakehouse & AppSec
 
 Engenheiro de Software com sólida vivência no ciclo completo de engenharia distribuída, integrando **Agentes de Inteligência Artificial Generativa (LLMs)**, **microsserviços transacionais ACID de alta concorrência** e pipelines analíticos de **Big Data & Data Lakehouse**. Especialista em Clean Architecture com Python (FastAPI, PySpark), TypeScript (React, Vite, Node, Bun) e Flutter/Dart (Isolates, Drift Offline-First). Domínio aprofundado em PostgreSQL Internals (MVCC, HOT, PgBouncer), bancos em memória (Redis Locks com Lua), Azure Databricks (Lakeflow Jobs/Pipelines) e orquestração de segurança defensiva (Purple Team SIEM e conformidade rigorosa com OWASP Top 10 LLM e LGPD).
 
@@ -10,11 +10,11 @@ Engenheiro de Software com sólida vivência no ciclo completo de engenharia dis
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,cassandra,redis,supabase,ts,js,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,bun,dart,flutter,kotlin,swift,java,spring,c,cpp,rust,php,rabbitmq,graphql,sentry,grafana,prometheus,docker,aws,azure,gcp,cloudflare,git,github,githubactions,gitlab,linux,redhat,arch,debian,ubuntu,fedora&perline=14" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,mysql,mongodb,cassandra,redis,supabase,ts,react,nextjs,vue,angular,tailwind,bootstrap,nodejs,express,nestjs,bun,dart,flutter,kotlin,swift,java,spring,c,cpp,rust,php,rabbitmq,graphql,sentry,grafana,prometheus,docker,aws,azure,gcp,cloudflare,git,github,githubactions,gitlab,linux,redhat,arch,debian,ubuntu,fedora&perline=14" alt="Stack Tecnológica" />
   </a>
 </p>
 
-- **Linguagens:** Python 3.12, TypeScript, JavaScript, Dart, Java, C/C++, Rust, Delphi, PHP, Kotlin, Swift
+- **Linguagens:** Python 3.12, TypeScript, Dart, Java, C/C++, Rust, Delphi, PHP, Kotlin, Swift
 - **Backend & Runtimes:** FastAPI, SQLModel, asyncpg, Node.js, Bun, Express, NestJS, Spring Boot, Django, Flask
 - **IA Generativa & Agentes:** Gemini API, Function Calling determinístico, Sanitização de PII (ZDR), RAG Vetorizado, OWASP Top 10 LLM
 - **Engenharia de Dados & BI:** Azure Databricks (Lakeflow, Unity Catalog), PySpark (Medallion Architecture), DuckDB (pushdown/httpfs), MinIO S3, Power BI (DAX)
@@ -77,6 +77,7 @@ Data Lakehouse analítico ponta a ponta implementando a arquitetura Medalhão (B
 Ambiente integrado de emulação de adversários (Red Team) e detecção defensiva automatizada com resposta em tempo real (SOAR) em Linux Fedora nativo.
 - **Destaques:** Ingest Pipeline no Elasticsearch normalizando logs brutos para o Elastic Common Schema (ECS 8.x); Detection Engine no Kibana mapeado para a matriz MITRE ATT&CK (SQLi T1190, Path Traversal T1083, BOLA T1068); Resposta automatizada via Webhooks acionando regras no kernel Linux (iptables) para isolamento imediato de IPs atacantes.
 - **Tech Stack:** Elasticsearch 8, Kibana SIEM, Filebeat ECS, Netfilter/iptables, Fedora SELinux.
+
 ---
 
 ### Formação & Especializações
@@ -93,12 +94,12 @@ Ambiente integrado de emulação de adversários (Red Team) e detecção defensi
 ### Estatísticas do GitHub
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Londrik&theme=tokyonight" alt="Streak do GitHub" height="170" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Londrik&layout=compact&theme=tokyonight&hide=HTML,CSS,TeX,ejs,Tex,Text,Jupyter%20Notebook,jupyter%20notebook,html,css" alt="Linguagens mais usadas" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=Londrik&theme=tokyonight&hide_border=true" alt="Streak do GitHub" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Londrik&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=javascript,html,css,jupyter%20notebook,tex&cache_seconds=1800" alt="Linguagens mais usadas" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Londrik&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&show=lines_of_code,loc" alt="Estatísticas Gerais com Linhas de Código" height="170" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Londrik&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=1800" alt="Estatísticas Gerais do GitHub" height="170" />
 </p>
 
 ---
