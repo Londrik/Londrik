@@ -82,7 +82,7 @@ Aplicação mobile corporativa em Flutter/Dart projetada para operação em camp
 ### Formação & Certificações
 
 - **Bacharelado em Engenharia de Software** — Universidade Católica de Brasília (UCB) | *6º Período · CRA: 9,2*
-- **Técnico em Desenvolvimento de Sistemas** — SENAI
+- **Técnico em Desenvolvimento de Sistemas** — SENAI Gama | *Em andamento (Abr 2026 – Nov 2027)*
 - **Certificações & Trilhas:** Microsoft Certified Azure AI Fundamentals (AI-900), AWS Certified Cloud Practitioner, Microsoft Learn (SC-200, AI-102, DP-203/DP-700, PL-300), PortSwigger Web Security Academy, DeepLearning.AI
 
 ---
