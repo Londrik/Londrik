@@ -32,7 +32,7 @@ Engenheiro de Software focado em **sistemas distribuídos de alta concorrência*
 - Modelagem e otimização de consultas em PostgreSQL 16, além de camadas de cache e locks distribuídos via Redis.
 - Observabilidade com OpenTelemetry, Prometheus, Grafana e Sentry, com esteiras de CI/CD, linting estrito e testes automatizados com Pytest.
 
-#### **Desenvolvedor Full Stack** — T4B *(Mar 2025 – Jun 2026)*
+#### **Desenvolvedor Full Stack** — T4B *(Abr 2025 – Presente)*
 *Brasília-DF*
 - Desenvolvimento de frontend escalável de produto SaaS com React, Vite e TypeScript, reduzindo o tempo de carregamento e build em 20%.
 - Implementação de APIs RESTful com Node.js, Bun e Express, gerando ganho de performance em consultas de 30%.
@@ -43,7 +43,7 @@ Engenheiro de Software focado em **sistemas distribuídos de alta concorrência*
 - Programação em baixo nível e firmware para microcontroladores ESP32 em soluções de IoT e telemetria de sensores.
 - Testes de integração, depuração de memória/concorrência e documentação técnica de arquitetura.
 
-#### **Software Engineer / Automação** — Conecta Tecnologias *(Jan 2021 – Fev 2022)*
+#### **Software Engineer / Automação** — Conecta Tecnologias *(Jan 2021 – Fev 2023)*
 *Brasília-DF*
 - Scripts de automação em Python para rotinas de backup e integridade de dados operacionais.
 - Desenvolvimento e suporte de sistema web interno para controle e abertura de chamados técnicos.
